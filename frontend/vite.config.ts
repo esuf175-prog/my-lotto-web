@@ -5,7 +5,7 @@ import path from 'path';
 export default defineConfig({
   plugins: [react()],
 
-  base: '/LottoManager/',
+  base: '/',
 
   resolve: {
     alias: {
